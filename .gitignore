@@ -1,0 +1,73 @@
+# ========================
+# ⚠ Windows User Folder 전체 보호용
+# ========================
+
+# OS & 시스템 파일
+NTUSER.*
+ntuser.*
+*.lnk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.regtrans-ms
+*.blf
+
+# Windows 기본 디렉토리 무시
+AppData/
+Contacts/
+Documents/
+Downloads/
+Favorites/
+Links/
+Music/
+Pictures/
+Saved Games/
+Searches/
+Videos/
+OneDrive/
+Desktop/
+
+# 숨김 및 프로필 파일
+.bash_history
+.python_history
+.lesshst
+.gitattributes
+.gitconfig
+
+# Python 무시 대상
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+env/
+venv/
+
+# 개발 환경
+.vscode/
+.idea/
+.Streamlit/
+.cursor/
+.cache/
+.docker/
+
+# Pip / Python install scripts
+get-pip.py
+pip/
+
+# 기타
+*.log
+*.tmp
+
+# ========================
+# 여기부터 네가 Git으로 관리할 폴더만 '예외'로 허용
+# 예: Desktop 아래 특정 프로젝트
+# ========================
+!Desktop/pr/
+!Desktop/Practice/
+!Desktop/Virtual_Metrology/
+!Desktop/app/
+!Desktop/fdc_mpc/
+!Desktop/test.py
+!Desktop/requirements.txt
